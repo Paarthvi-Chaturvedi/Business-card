@@ -29,3 +29,4 @@ A simple and modern profile card built using HTML and CSS. This project displays
 
 1. Clone the repository
 2. Open `index.html` in your browser
+<img width="655" height="810" alt="bu" src="https://github.com/user-attachments/assets/85173418-e4a1-4f63-9ccb-23241541e7a7" />
